@@ -16,7 +16,7 @@ An end-to-end data analysis project examining deforestation trends across
 
 
 
-!\[Dashboard Overview](dashboard\_preview.png)
+![Dashboard Overview](dashboard_preview.png)
 
 
 
